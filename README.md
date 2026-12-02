@@ -170,4 +170,202 @@
       width: 142px;
       height: 142px;
       border-radius: 50%;
-      border: 4
+      border: 4px solid rgba(255, 255, 255, 0.75);
+      background: radial-gradient(circle at 30% 25%, #22c55e, var(--green-2));
+      color: #fff;
+      box-shadow: 0 12px 26px rgba(22, 163, 74, 0.38);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      z-index: 2;
+      transition: transform 0.12s ease, background 0.25s ease;
+    }
+    .round-punch-btn:active {
+      transform: scale(0.9);
+    }
+    .round-punch-btn.active-present {
+      background: radial-gradient(circle at 30% 25%, #3b82f6, #1d4ed8);
+      box-shadow: 0 12px 26px rgba(37, 99, 235, 0.35);
+    }
+    .punch-emoji {
+      font-size: 30px;
+      line-height: 1.1;
+      margin-bottom: 4px;
+    }
+    .punch-label {
+      font-size: 16px;
+      font-weight: 900;
+    }
+    .punch-sub {
+      font-size: 11px;
+      opacity: 0.95;
+      margin-top: 2px;
+    }
+
+    .punch-info-pill {
+      display: inline-block;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-top: 2px;
+    }
+
+    .ot-quick-bar {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: 12px;
+    }
+    .ot-pill-btn {
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      color: var(--navy);
+      padding: 6px 11px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .stat-card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 10px 9px;
+      border: 1px solid var(--border);
+    }
+    .stat-title {
+      font-size: 11px;
+      color: var(--muted);
+      font-weight: 700;
+    }
+    .stat-num {
+      font-size: 16px;
+      font-weight: 900;
+      color: var(--navy);
+      margin: 4px 0 3px;
+    }
+    .stat-desc {
+      font-size: 10px;
+      line-height: 1.35;
+    }
+    .c-green { color: var(--green); font-weight: 700; }
+    .c-blue { color: var(--blue); font-weight: 700; }
+    .c-red { color: var(--red); font-weight: 700; }
+
+    .salary-banner {
+      background: linear-gradient(135deg, var(--navy), #1e3a5f);
+      color: #fff;
+      border-radius: 14px;
+      padding: 14px;
+      margin-bottom: 12px;
+    }
+    .salary-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .salary-total {
+      font-size: 24px;
+      font-weight: 900;
+      color: #4ade80;
+      margin-top: 2px;
+    }
+    .auto-tag {
+      background: rgba(74, 222, 128, 0.18);
+      color: #4ade80;
+      border: 1px solid rgba(74, 222, 128, 0.4);
+      padding: 4px 9px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .salary-sub {
+      font-size: 11px;
+      color: #cbd5e1;
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      line-height: 1.5;
+    }
+
+    .cal-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+    .cal-btn {
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 5px 10px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .cal-month {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--navy);
+    }
+    .cal-days-hdr {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      text-align: center;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    .cal-cells {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 4px;
+    }
+    .cal-cell {
+      min-height: 46px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      padding: 2px;
+    }
+    .cal-cell.blank {
+      background: transparent;
+      border: none;
+      cursor: default;
+    }
+    .cal-cell.is-today {
+      border: 2px solid var(--navy);
+    }
+    .cal-cell .num {
+      font-size: 12px;
+      font-weight: 800;
+    }
+    .cal-cell .tag {
+      font-size: 9px;
+      font-weight: 700;
+      margin-top: 1px;
+    }
+    .st-P { background: #dcfce7; border-color: #86efac; color: #166534; }
+    .st-OFF { background: #dbeafe; border-color: #93c5fd; color: #1e40af; }
+    .st-A { background: #fee2e2; border-color: #fca5a5; color: #991b1b; }
+    .st-L { backgroun
